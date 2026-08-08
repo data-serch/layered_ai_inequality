@@ -1,0 +1,13 @@
+{
+  "observations": 1200,
+  "declared_ai_use": 600,
+  "declared_non_use": 517,
+  "uncertainty": 83,
+  "high_comfort": 477,
+  "very_comfortable": 241,
+  "perceived_productivity_gain": 362,
+  "other_selected_declared_users": 11,
+  "other_only_declared_users": 8,
+  "age_mean": 38.11083333333333,
+  "age_population_sd": 15.217650365246564
+}

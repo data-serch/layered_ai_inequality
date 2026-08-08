@@ -1,0 +1,17 @@
+specification,term,predictor,OR,CI_low,CI_high,p_value
+Original Model 2 (N=600),productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",1.0837382227784256,0.8291472037134365,1.4165018349586789,0.5561259674368223
+Original Model 2 (N=600),transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",0.828141445540524,0.6140708607385803,1.1168389475394964,0.21653567879535007
+Original Model 2 (N=600),informational_repertoire_z_model,"Informational repertoire, 1-SD increase",0.9781395500310806,0.7664743987555138,1.248256929244399,0.8589952544956995
+Original Model 2 (N=600),social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",0.7684150003466367,0.5932016843400844,0.9953808769349485,0.04603987703710487
+Original Model 2 (N=600),entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",1.1395053269624233,0.8932344630221289,1.4536747561021628,0.29318112464879476
+Original Model 2 (N=600),"C(comfort_5cat_user, Treatment(reference=3))[T.4]",Somewhat comfortable,2.3592571338559023,1.331480742961859,4.18037906524151,0.003273121238971216
+Original Model 2 (N=600),"C(comfort_5cat_user, Treatment(reference=3))[T.5]",Very comfortable,9.281068196628162,4.957515363180972,17.375281882170995,3.3140151531740997e-12
+Original Model 2 (N=600),ai_technology_diversity_z_model,"AI-technology-category diversity, 1-SD increase",1.1673631138642735,0.9127703764401198,1.492967645297253,0.2176383034865763
+Excluding other-only (N=592),productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",1.0654141343202475,0.8142551092039695,1.3940437889533952,0.6441243112630859
+Excluding other-only (N=592),transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",0.8458784719064841,0.6253738034041917,1.144132333877759,0.277394687950686
+Excluding other-only (N=592),informational_repertoire_z_model,"Informational repertoire, 1-SD increase",0.9682329119469039,0.7580848581498141,1.2366359276258163,0.7959464346245853
+Excluding other-only (N=592),social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",0.7794362208766861,0.6016847669630445,1.0096995233582906,0.05917764082883729
+Excluding other-only (N=592),entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",1.14257135714018,0.8903227285465964,1.4662877452182546,0.29500767798545413
+Excluding other-only (N=592),"C(comfort_5cat_user, Treatment(reference=3))[T.4]",Somewhat comfortable,2.450087872771228,1.3749587083107797,4.36589880700898,0.002363580042408502
+Excluding other-only (N=592),"C(comfort_5cat_user, Treatment(reference=3))[T.5]",Very comfortable,9.569093245085837,5.066666605067029,18.072542101265018,3.361157266018739e-12
+Excluding other-only (N=592),ai_technology_diversity_z_model,"AI-technology-category diversity, 1-SD increase",1.1282025804895917,0.877484352016271,1.450556992496399,0.3468513016953947

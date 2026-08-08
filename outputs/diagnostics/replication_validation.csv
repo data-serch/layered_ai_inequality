@@ -1,0 +1,32 @@
+check,observed,expected,tolerance,passed
+observations,1200.0,1200.0,0.0,True
+declared_ai_use,600.0,600.0,0.0,True
+declared_non_use,517.0,517.0,0.0,True
+uncertainty,83.0,83.0,0.0,True
+high_comfort,477.0,477.0,0.0,True
+very_comfortable,241.0,241.0,0.0,True
+perceived_productivity_gain,362.0,362.0,0.0,True
+other_only_declared_users,8.0,8.0,0.0,True
+Model 1 AIC,1500.263232442078,1500.263232,1e-05,True
+Model 2 AIC,1422.6221888369396,1422.622189,1e-05,True
+Model 3 AIC,1419.860185983309,1419.860186,1e-05,True
+Figure 1 A/B,0.6978688809919827,0.6979,0.0006,True
+Figure 1 C+,0.6432514870852418,0.6433,0.0006,True
+Figure 1 C/C-,0.4593730475093809,0.4594,0.0006,True
+Figure 1 D+/D/E,0.3916270361035435,0.3916,0.0006,True
+Figure 2 Overall digital diversity,0.13608314946291,0.1361,0.0006,True
+Figure 2 Productive-educational,0.0741191413134516,0.0741,0.0006,True
+Figure 2 Transactional,0.0633873197594574,0.0634,0.0006,True
+Figure 2 Entertainment,0.0445391027665872,0.0445,0.0006,True
+High comfort productive-educational OR,1.4475458868134936,1.447546,1e-05,True
+Very comfortable productive-educational OR,1.5432028708711196,1.543203,1e-05,True
+Productivity Model 2 somewhat comfortable OR,2.3592571338559023,2.359257,1e-05,True
+Productivity Model 2 very comfortable OR,9.281068196628162,9.281068,1e-05,True
+Productivity Model 2 technology diversity OR,1.1673631138642735,1.167363,1e-05,True
+Figure 3 Neutral,0.345401039388868,0.3454,0.0006,True
+Figure 3 Somewhat comfortable,0.5385370171717281,0.5385,0.0006,True
+Figure 3 Very comfortable,0.8081042661355565,0.8081,0.0006,True
+KHB overall women component,-0.0784014014136466,-0.078401,1e-05,True
+KHB overall age component,0.0998267967937653,0.099827,1e-05,True
+KHB repertoires women component,-0.105528204412392,-0.105528,1e-05,True
+KHB repertoires age component,0.0668110577603597,0.066811,1e-05,True

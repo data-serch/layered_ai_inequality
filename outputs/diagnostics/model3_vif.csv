@@ -1,0 +1,20 @@
+term,VIF
+"C(gender, Treatment(reference=2))[T.1]",1.2098736612436127
+"C(ses_amai, Treatment(reference=4))[T.1]",1.8058752270472989
+"C(ses_amai, Treatment(reference=4))[T.2]",1.7375470882886048
+"C(ses_amai, Treatment(reference=4))[T.3]",1.5098012378342431
+"C(region, Treatment(reference=4))[T.1]",1.1740104032190724
+"C(region, Treatment(reference=4))[T.2]",1.2861044968976634
+"C(region, Treatment(reference=4))[T.3]",1.2490896123972974
+"C(region, Treatment(reference=4))[T.5]",1.2455180445333636
+"C(region, Treatment(reference=4))[T.6]",1.3344387339384447
+"C(daily_connection_time, Treatment(reference=1))[T.2]",1.6711333231865615
+"C(daily_connection_time, Treatment(reference=1))[T.3]",1.6870262842118056
+"C(daily_connection_time, Treatment(reference=1))[T.4]",1.4732718431859289
+"C(daily_connection_time, Treatment(reference=1))[T.5]",1.8329000717455037
+age_z_model,1.3545177559415207
+productive_educational_repertoire_z_model,2.0009920954173226
+transactional_repertoire_z_model,2.777628035793432
+informational_repertoire_z_model,1.858471530562106
+social_communication_repertoire_z_model,1.8302629333575615
+entertainment_repertoire_z_model,1.5654182601287834

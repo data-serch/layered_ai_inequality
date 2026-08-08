@@ -1,0 +1,86 @@
+model,term,predictor,OR,CI_low,CI_high,p_value
+High comfort,Intercept,Intercept,0.8819202446276012,0.415457876379376,1.8721111383474502,0.7435301653819403
+High comfort,"C(gender, Treatment(reference=2))[T.1]",Women,1.4970524091507973,0.9117620087198978,2.458060211228558,0.11074736310973665
+High comfort,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,2.664772300605049,1.2080118100882382,5.878263237801654,0.015176914381924396
+High comfort,"C(ses_amai, Treatment(reference=4))[T.2]",C+,1.8570611953346392,0.9012600281254992,3.826505309894311,0.0933236015404928
+High comfort,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,1.2121827282365505,0.7179605360970148,2.0466124428271573,0.47148754379486135
+High comfort,"C(region, Treatment(reference=4))[T.1]",Pacific,3.237089032344459,1.028068102141134,10.192656869229717,0.04472139497321836
+High comfort,"C(region, Treatment(reference=4))[T.2]",North,1.9616492081781003,0.9943286800517137,3.870015713260564,0.05194873901411954
+High comfort,"C(region, Treatment(reference=4))[T.3]",Bajío,1.1619462457577068,0.6373285336290336,2.1184036282553858,0.6242446647666733
+High comfort,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,1.7259172506561262,0.8424575945869464,3.5358341775919193,0.13583849592464495
+High comfort,"C(region, Treatment(reference=4))[T.6]",Southeast,1.2028006407417782,0.63914442579486,2.2635406380484886,0.5670542411118309
+High comfort,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,2.177807789044172,1.1206007653766867,4.23241435537229,0.02168528322172309
+High comfort,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,2.7870186062810482,1.3519590459432853,5.74534615901568,0.005486831794135411
+High comfort,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,2.2208499640513346,0.9380416169618583,5.257948553286161,0.0695995174978474
+High comfort,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,1.8086063029955106,0.9045901460518431,3.616064991987676,0.09367978573018408
+High comfort,age_z_model,"Age, 1-SD increase",1.3304697483266321,1.0530242712727964,1.6810151479915478,0.016712849365883107
+High comfort,productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",1.4475458868134936,1.0932727615566635,1.9166205983647944,0.009804771193650216
+High comfort,transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",0.698895623416595,0.4946241575581512,0.9875277722832309,0.04224283010659349
+High comfort,informational_repertoire_z_model,"Informational repertoire, 1-SD increase",1.0160330970963813,0.7746034413549905,1.332711939143277,0.9085199417596166
+High comfort,social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",1.2121375962927183,0.9138141012075244,1.6078516958807803,0.18197725648253993
+High comfort,entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",1.2774477855301636,0.9856017334122179,1.6557122308483245,0.0642603186035455
+Very comfortable,Intercept,Intercept,0.21200609181192173,0.098578579258647,0.45594675134681867,7.183017336312417e-05
+Very comfortable,"C(gender, Treatment(reference=2))[T.1]",Women,1.012736684924236,0.6866428186615923,1.493695943679285,0.9491022300799794
+Very comfortable,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,2.1082376701601113,1.1136402231955307,3.991114887291341,0.021991903687001844
+Very comfortable,"C(ses_amai, Treatment(reference=4))[T.2]",C+,1.1516324967374467,0.6146487631766179,2.1577484361757815,0.6594303522308014
+Very comfortable,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,1.223027782470389,0.7341064528183934,2.0375750014888836,0.43948098752303677
+Very comfortable,"C(region, Treatment(reference=4))[T.1]",Pacific,1.7482879652958587,0.8286640679681534,3.6884799615998305,0.1424929426143455
+Very comfortable,"C(region, Treatment(reference=4))[T.2]",North,1.6134048665987426,0.935189347108503,2.7834740329462835,0.08558746969912819
+Very comfortable,"C(region, Treatment(reference=4))[T.3]",Bajío,1.2124259055241338,0.7169293467957978,2.05037858047776,0.47240936687184953
+Very comfortable,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,1.3538203072873058,0.7606152149789442,2.4096670541546197,0.3031094280306522
+Very comfortable,"C(region, Treatment(reference=4))[T.6]",Southeast,1.4623550683031938,0.8522884170176132,2.5091064281680193,0.16767308379099088
+Very comfortable,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,1.6826893242856786,0.8502075348363655,3.3302967170362057,0.1351580142354998
+Very comfortable,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,1.8244291262374543,0.926568242989461,3.592332957499625,0.08197531291836709
+Very comfortable,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,1.175362016501079,0.5447604959405968,2.535932543067743,0.6804713314828363
+Very comfortable,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,1.8820024751646345,0.9610072634399095,3.685646770085295,0.0651861203005327
+Very comfortable,age_z_model,"Age, 1-SD increase",1.1783519829318743,0.9727773192475162,1.4273702400396766,0.09338569949372894
+Very comfortable,productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",1.5432028708711196,1.2246385989953288,1.9446350152760044,0.0002352932317561339
+Very comfortable,transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",1.050086576420273,0.7936932480908523,1.3893047731355128,0.7322105215363035
+Very comfortable,informational_repertoire_z_model,"Informational repertoire, 1-SD increase",0.811142559668979,0.6417154056247527,1.0253022544562147,0.07995654972640658
+Very comfortable,social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",0.9763247826711658,0.7644617359160789,1.2469035878108892,0.8477645668809237
+Very comfortable,entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",1.1262473288810615,0.9043362799079473,1.4026121410730532,0.28829437176451955
+Perceived productivity Model 1,Intercept,Intercept,0.9148771665436826,0.4524324184963341,1.8500005650452276,0.8044205902325477
+Perceived productivity Model 1,"C(gender, Treatment(reference=2))[T.1]",Women,0.7930515150022823,0.5421588313913001,1.160048806792355,0.2321303902026174
+Perceived productivity Model 1,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,1.6222576591631912,0.862804479175932,3.0501926870236034,0.1331275070314458
+Perceived productivity Model 1,"C(ses_amai, Treatment(reference=4))[T.2]",C+,1.4527929912562714,0.780252493446935,2.7050313753170814,0.23895833816317746
+Perceived productivity Model 1,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.9399505040776033,0.5812267381444179,1.520072791104484,0.8006490165978097
+Perceived productivity Model 1,"C(region, Treatment(reference=4))[T.1]",Pacific,2.8969253453235217,1.230470230694386,6.820300277920486,0.014904377872065786
+Perceived productivity Model 1,"C(region, Treatment(reference=4))[T.2]",North,1.4266414827348615,0.8402524287533881,2.422255325437781,0.1883252308556118
+Perceived productivity Model 1,"C(region, Treatment(reference=4))[T.3]",Bajío,1.1335657344202774,0.6623483633998628,1.9400233249705177,0.647461739672082
+Perceived productivity Model 1,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,1.064807920247047,0.6061049485608361,1.870659379556341,0.8271075564321226
+Perceived productivity Model 1,"C(region, Treatment(reference=4))[T.6]",Southeast,1.768650287830409,1.0441991528357442,2.9957157426794536,0.03393644703366223
+Perceived productivity Model 1,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,1.2955087489325108,0.6917877246896891,2.4260952582145388,0.418614732510623
+Perceived productivity Model 1,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,1.563541165426333,0.8362206270076781,2.9234640919235404,0.1615756287795398
+Perceived productivity Model 1,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.8995063618023549,0.44012309594556664,1.8383759052330622,0.7715074364363194
+Perceived productivity Model 1,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,1.3192251800921613,0.7169654194892092,2.4273905386247,0.37320168398662856
+Perceived productivity Model 1,age_z_model,"Age, 1-SD increase",1.4452603674558824,1.1872570739006791,1.759330456441189,0.00024182141028771857
+Perceived productivity Model 1,productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",1.2949315821710845,1.0244787986699433,1.6367813610990487,0.030595810488165138
+Perceived productivity Model 1,transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",0.8204253917369304,0.6197055900028932,1.0861574177563145,0.1667739929273787
+Perceived productivity Model 1,informational_repertoire_z_model,"Informational repertoire, 1-SD increase",0.9458620148598506,0.7550392907180316,1.184911781615937,0.6282895155658061
+Perceived productivity Model 1,social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",0.8262917125016602,0.6495053141184981,1.0511969329697608,0.12031271768562132
+Perceived productivity Model 1,entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",1.20689192839151,0.9632220298256031,1.512203917387875,0.10219476475065169
+Perceived productivity Model 2,Intercept,Intercept,0.5055754423012006,0.20362982106971428,1.25525095742507,0.14156156123397876
+Perceived productivity Model 2,"C(gender, Treatment(reference=2))[T.1]",Women,0.7214257770614696,0.4747884451644542,1.0961832730122008,0.12608318469400914
+Perceived productivity Model 2,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,1.1427630344922348,0.5562977509686923,2.3474970925693994,0.7163647996670934
+Perceived productivity Model 2,"C(ses_amai, Treatment(reference=4))[T.2]",C+,1.322977326643668,0.6656290534359712,2.6294961101507712,0.42452263705008253
+Perceived productivity Model 2,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.8517554840945759,0.4888666742208695,1.4840189420590588,0.571101345200659
+Perceived productivity Model 2,"C(region, Treatment(reference=4))[T.1]",Pacific,2.523325426246967,0.9327850684069277,6.825978912396954,0.06831471425132578
+Perceived productivity Model 2,"C(region, Treatment(reference=4))[T.2]",North,1.177563367093224,0.6770490803557881,2.048087094057119,0.5627132252397236
+Perceived productivity Model 2,"C(region, Treatment(reference=4))[T.3]",Bajío,1.1008914101110823,0.6081129902024996,1.992988007792413,0.7509265819099398
+Perceived productivity Model 2,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,0.8943854157794139,0.490367763650123,1.6312762201262092,0.7158442565927612
+Perceived productivity Model 2,"C(region, Treatment(reference=4))[T.6]",Southeast,1.6561287328648782,0.9253943015115709,2.9638850977799462,0.08934532427808178
+Perceived productivity Model 2,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,1.0029749968352908,0.4947039856120391,2.033456114230001,0.9934272258155773
+Perceived productivity Model 2,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,1.170363404218056,0.5908147821068611,2.3184093211891383,0.651945640217685
+Perceived productivity Model 2,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.6983292549268725,0.3206209641779388,1.5209976975057575,0.3659600188633624
+Perceived productivity Model 2,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,1.0155933014122842,0.5141563471311327,2.0060624742427664,0.9644645326198746
+Perceived productivity Model 2,"C(comfort_5cat_user, Treatment(reference=3))[T.1]",Not at all comfortable,1.0998995297296579,0.2214095215488238,5.463988030129723,0.9073152946605667
+Perceived productivity Model 2,"C(comfort_5cat_user, Treatment(reference=3))[T.2]",Slightly comfortable,0.9898538862268031,0.42295680248007894,2.31657396295087,0.9812459629507942
+Perceived productivity Model 2,"C(comfort_5cat_user, Treatment(reference=3))[T.4]",Somewhat comfortable,2.3592571338559023,1.331480742961859,4.18037906524151,0.003273121238971216
+Perceived productivity Model 2,"C(comfort_5cat_user, Treatment(reference=3))[T.5]",Very comfortable,9.281068196628162,4.957515363180972,17.375281882170995,3.3140151531740997e-12
+Perceived productivity Model 2,age_z_model,"Age, 1-SD increase",1.40720687874124,1.1344203636403205,1.7455885516918623,0.0018892160856361442
+Perceived productivity Model 2,productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",1.0837382227784256,0.8291472037134365,1.4165018349586789,0.5561259674368223
+Perceived productivity Model 2,transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",0.828141445540524,0.6140708607385803,1.1168389475394964,0.21653567879535007
+Perceived productivity Model 2,informational_repertoire_z_model,"Informational repertoire, 1-SD increase",0.9781395500310806,0.7664743987555138,1.248256929244399,0.8589952544956995
+Perceived productivity Model 2,social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",0.7684150003466367,0.5932016843400844,0.9953808769349485,0.04603987703710487
+Perceived productivity Model 2,entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",1.1395053269624233,0.8932344630221289,1.4536747561021628,0.29318112464879476
+Perceived productivity Model 2,ai_technology_diversity_z_model,"AI-technology-category diversity, 1-SD increase",1.1673631138642735,0.9127703764401198,1.492967645297253,0.2176383034865763

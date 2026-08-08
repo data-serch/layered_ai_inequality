@@ -1,0 +1,11 @@
+Digital specification,Gap,KHB total b,Direct b,Decomposed component b,Share (%),Pattern,Total CI low,Total CI high,Direct CI low,Direct CI high,Decomposed CI low,Decomposed CI high,Bootstrap SE decomposed,Wald p
+Overall digital diversity,Women,-0.314682,-0.23628,-0.078401,24.91,Attenuation,-0.5985,-0.0268,-0.5102,0.0395,-0.1565,-0.009,0.038,0.039
+Overall digital diversity,"Age, 1-SD increase",-0.402778,-0.502605,0.099827,-24.78,Suppression,-0.568,-0.2508,-0.6717,-0.3531,0.0583,0.1506,0.0237,0.0
+Overall digital diversity,A/B,2.014469,1.543753,0.470716,23.37,Attenuation,1.5469,2.5844,1.0682,2.0945,0.302,0.659,0.0906,0.0
+Overall digital diversity,C+,1.630607,1.231943,0.398664,24.45,Attenuation,1.1692,2.1309,0.7835,1.718,0.2568,0.5709,0.0812,0.0
+Overall digital diversity,C/C-,0.448161,0.316401,0.13176,29.4,Attenuation,0.1119,0.7907,-0.0059,0.6631,0.0486,0.2217,0.0444,0.003
+Five digital repertoires,Women,-0.319845,-0.214317,-0.105528,32.99,Attenuation,-0.6069,-0.0304,-0.4977,0.067,-0.2022,-0.0214,0.0459,0.0215
+Five digital repertoires,"Age, 1-SD increase",-0.40544,-0.472251,0.066811,-16.48,Suppression,-0.5751,-0.2534,-0.6506,-0.3131,0.0068,0.1293,0.0322,0.0383
+Five digital repertoires,A/B,2.030236,1.493172,0.537064,26.45,Attenuation,1.5606,2.6076,0.9701,2.0503,0.3432,0.7519,0.1014,0.0
+Five digital repertoires,C+,1.650038,1.208201,0.441837,26.78,Attenuation,1.1941,2.1746,0.7517,1.7086,0.2763,0.6385,0.0944,0.0
+Five digital repertoires,C/C-,0.452456,0.327504,0.124952,27.62,Attenuation,0.1128,0.8106,-0.0055,0.6866,0.0344,0.2192,0.0485,0.01

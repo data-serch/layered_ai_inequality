@@ -1,0 +1,103 @@
+model,outcome_contrast,term,predictor,RRR,CI_low,CI_high,p_value
+Model 1,Declared non-use vs declared use,Intercept,Intercept,2.5131745436511364,1.6555277559848407,3.8151255779452677,1.5116660627087418e-05
+Model 1,Declared non-use vs declared use,"C(gender, Treatment(reference=2))[T.1]",Women,1.2928566853809984,0.9854444677689161,1.6961670227025911,0.06372176366706776
+Model 1,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,0.17411444279493443,0.10746059872368367,0.28211120680373675,1.2527863713438828e-12
+Model 1,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.2]",C+,0.22807393610384008,0.14438989621882006,0.3602587278757143,2.342216914077431e-10
+Model 1,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.6866367019899872,0.5029557393195129,0.9373985097725978,0.017933902776787275
+Model 1,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.1]",Pacific,1.5196927035631724,0.891140869130873,2.59158343339764,0.12435278935537218
+Model 1,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.2]",North,1.2765400237204758,0.8597916593630693,1.8952898814666814,0.22597094683176477
+Model 1,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.3]",Bajío,1.05256466281361,0.6963667566466993,1.5909610256797717,0.8079621976419651
+Model 1,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,0.9408654129978359,0.6191672309893258,1.4297070017112217,0.77524335595879
+Model 1,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.6]",Southeast,1.4758541910243816,1.0194343872542906,2.136621660400111,0.03921466113612535
+Model 1,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,0.510130785815884,0.3471221610918828,0.7496882878885046,0.0006110687079216324
+Model 1,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,0.37307607371581186,0.24938592619212613,0.5581139196763557,1.603980498791891e-06
+Model 1,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.5054682366082712,0.31355892783749617,0.8148329246497766,0.0051026176894461575
+Model 1,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,0.34068093236669367,0.2309853290304083,0.5024712961876484,5.598849144733776e-08
+Model 1,Declared non-use vs declared use,age_z_model,"Age, 1-SD increase",1.4486256397015038,1.2531016782755513,1.6746575959330388,5.44780562047472e-07
+Model 1,Uncertainty vs declared use,Intercept,Intercept,0.284786113248833,0.1266876332131433,0.6401819044399277,0.0023725259249361102
+Model 1,Uncertainty vs declared use,"C(gender, Treatment(reference=2))[T.1]",Women,1.7442819089653836,1.0554184385053627,2.8827612508386773,0.02997792059795939
+Model 1,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,0.07875708465254626,0.022775517315674086,0.2723397364370582,5.950910407618547e-05
+Model 1,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.2]",C+,0.1956810967276621,0.07869967742492565,0.4865469957366454,0.00044782045800623714
+Model 1,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.4994860876589706,0.29568283446979626,0.8437633933408117,0.009458024069218302
+Model 1,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.1]",Pacific,4.869852466829326,2.105485219945864,11.26365686352025,0.00021536427045136937
+Model 1,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.2]",North,1.9289534906092844,0.8767237564599604,4.244052407063608,0.10247830154099356
+Model 1,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.3]",Bajío,2.2727854835743724,1.045452819774123,4.940972712152086,0.0382512278394701
+Model 1,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,1.4011713839059117,0.5833482746639332,3.365538791055572,0.4505765673029225
+Model 1,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.6]",Southeast,1.5414837234810543,0.7072334909658838,3.359812706991332,0.27633382307750176
+Model 1,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,0.4609215366546565,0.229763500785813,0.9246406075181448,0.029217089692877597
+Model 1,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,0.5585891265601015,0.28557261973589587,1.0926180969300983,0.0889048360417774
+Model 1,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.24620238909408917,0.08023701233488131,0.7554570469629257,0.014277692580976584
+Model 1,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,0.28275768315810595,0.13780783502975102,0.5801695336675102,0.0005718453459472563
+Model 1,Uncertainty vs declared use,age_z_model,"Age, 1-SD increase",1.3271390704901378,1.0114744709329988,1.7413174163424803,0.04112262615561965
+Model 2,Declared non-use vs declared use,Intercept,Intercept,1.8771404738435407,1.2161073990867228,2.897487805096624,0.00446407434807389
+Model 2,Declared non-use vs declared use,"C(gender, Treatment(reference=2))[T.1]",Women,1.217659443061392,0.9194950450553995,1.6125095260162574,0.1693604322964013
+Model 2,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,0.23331165090224187,0.14115154868559093,0.385644556886724,1.3776855134843628e-08
+Model 2,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.2]",C+,0.30093997793079436,0.18668707122520722,0.485115920039987,8.25386562992105e-07
+Model 2,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.7647226111987668,0.553799955279584,1.0559781858115636,0.10327964964129256
+Model 2,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.1]",Pacific,1.3569765555542814,0.784763887604506,2.3464196064688916,0.274605812807063
+Model 2,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.2]",North,1.1576291370428546,0.7730214620450752,1.7335938065487269,0.47743713143500455
+Model 2,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.3]",Bajío,0.9752049371828455,0.626529755729434,1.5179241860565298,0.9114407726512288
+Model 2,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,0.9614558623822022,0.6201532454401307,1.49059507808114,0.8605327443972385
+Model 2,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.6]",Southeast,1.257945190299403,0.8638037327214725,1.831927834824075,0.23148054253237793
+Model 2,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,0.5727189774415128,0.3861984578049282,0.8493224674846602,0.005566249328155926
+Model 2,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,0.5016631905004648,0.32768918061492297,0.7680020323858223,0.0014993549378265383
+Model 2,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.6797945214793054,0.41541338889074997,1.1124354770250593,0.12455248991936442
+Model 2,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,0.5265607443968198,0.34841673639217713,0.7957890324408603,0.002334068536070101
+Model 2,Declared non-use vs declared use,age_z_model,"Age, 1-SD increase",1.6689768091464587,1.424294081216771,1.9556941408399753,2.4126686049568323e-10
+Model 2,Declared non-use vs declared use,overall_diversity_z_model,"Overall digital diversity, 1-SD increase",0.5026675843122576,0.4272175545099221,0.5914426915536596,1.1404412510886288e-16
+Model 2,Uncertainty vs declared use,Intercept,Intercept,0.21259288097252166,0.0917980418920292,0.49233874828566565,0.0003018307938515035
+Model 2,Uncertainty vs declared use,"C(gender, Treatment(reference=2))[T.1]",Women,1.6564235449223,0.9966225749154604,2.7530371368576505,0.05154525125437367
+Model 2,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,0.10328831445500176,0.02921646013774616,0.36515292587318626,0.0004257299887406627
+Model 2,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.2]",C+,0.25081169695404776,0.09868400454563105,0.6374539381393,0.0036598576270957415
+Model 2,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.5481057300377165,0.3214343712686523,0.9346227975386288,0.02722507613761842
+Model 2,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.1]",Pacific,4.379104235887881,1.885427020808043,10.170934062752867,0.0005927568843211555
+Model 2,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.2]",North,1.7525511300417145,0.7916341725468934,3.8798672037222484,0.1664440824282457
+Model 2,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.3]",Bajío,2.0999065960112318,0.9561052758016363,4.612052483733331,0.06458145053620813
+Model 2,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,1.4381211767652842,0.5963553593369073,3.46805388210212,0.41851429852034217
+Model 2,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.6]",Southeast,1.3189879734959793,0.5966188812353619,2.9159809200552598,0.4939756802982894
+Model 2,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,0.522011208562484,0.2596733052144209,1.0493789557608022,0.06805005195558587
+Model 2,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,0.751930208657904,0.37968645172101356,1.4891209210376664,0.413464783785499
+Model 2,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.3344997469676514,0.1080005441275306,1.0360140462746128,0.05761393726840552
+Model 2,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,0.43722772481933897,0.21028627456126314,0.9090849307666165,0.026747404771327636
+Model 2,Uncertainty vs declared use,age_z_model,"Age, 1-SD increase",1.53521505204093,1.1616558342195655,2.0289014926666806,0.0025842879989170743
+Model 2,Uncertainty vs declared use,overall_diversity_z_model,"Overall digital diversity, 1-SD increase",0.501315495048054,0.37855192832963774,0.6638910193489541,1.447398444551641e-06
+Model 3,Declared non-use vs declared use,Intercept,Intercept,1.87593521270508,1.2107393163171887,2.9065983691446537,0.004863656332182835
+Model 3,Declared non-use vs declared use,"C(gender, Treatment(reference=2))[T.1]",Women,1.1872719811183243,0.893831948473018,1.5770467363096083,0.23597914380504958
+Model 3,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,0.2398967768104215,0.14401537290927874,0.39961333544775546,4.180481033321409e-08
+Model 3,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.2]",C+,0.3039970172962125,0.18722929534976263,0.49358828356617473,1.4712435164649788e-06
+Model 3,Declared non-use vs declared use,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.755950641258554,0.5460028681206547,1.0466270515870963,0.0919060155126927
+Model 3,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.1]",Pacific,1.353955182557754,0.7773686674790206,2.358204945820607,0.2844437602772575
+Model 3,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.2]",North,1.146127635470436,0.7630791728715013,1.7214577510297975,0.511083841313607
+Model 3,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.3]",Bajío,0.9630336827636252,0.6180007217239222,1.5007003091358537,0.867822810777936
+Model 3,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,0.9648548971150377,0.6225468300143825,1.495381435747352,0.872849972960342
+Model 3,Declared non-use vs declared use,"C(region, Treatment(reference=4))[T.6]",Southeast,1.320860950272033,0.9037059836047154,1.9305766273609906,0.15069224614930218
+Model 3,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,0.5642212297468744,0.3804175076329878,0.8368321376107716,0.004431567052783611
+Model 3,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,0.5175581266107285,0.33672822240227207,0.7954973673124449,0.0026718698867801076
+Model 3,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.704429309164982,0.4266014706703854,1.163194892016816,0.17093563366181197
+Model 3,Declared non-use vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,0.5262804928603626,0.3468209215386709,0.7985999112641874,0.00255339819980257
+Model 3,Declared non-use vs declared use,age_z_model,"Age, 1-SD increase",1.6105640568899664,1.366869543576462,1.8977060345925874,1.2443842363500624e-08
+Model 3,Declared non-use vs declared use,productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",0.6995151670265213,0.5840315363979276,0.8378339839627165,0.00010362667442365627
+Model 3,Declared non-use vs declared use,transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",0.7579447477313732,0.6091010185967719,0.9431608601427804,0.012970582736248503
+Model 3,Declared non-use vs declared use,informational_repertoire_z_model,"Informational repertoire, 1-SD increase",1.0355905446946632,0.865356816246053,1.2393127969030204,0.7027009331964955
+Model 3,Declared non-use vs declared use,social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",1.0070470167449406,0.8456774535783853,1.1992086222041916,0.9371832181186105
+Model 3,Declared non-use vs declared use,entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",0.7746259079756478,0.6616624906734578,0.9068751905467008,0.0014961466997214785
+Model 3,Uncertainty vs declared use,Intercept,Intercept,0.1802969159020379,0.07692551130590367,0.4225773391939973,8.078698359067256e-05
+Model 3,Uncertainty vs declared use,"C(gender, Treatment(reference=2))[T.1]",Women,1.6856023472882744,1.0249256563527789,2.7721574297343787,0.03969033073601837
+Model 3,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.1]",A/B,0.12884332479157537,0.03615011564894839,0.4592129802447892,0.0015769309940801292
+Model 3,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.2]",C+,0.28339354506935804,0.11178296522935337,0.7184627928074407,0.007893796038834036
+Model 3,Uncertainty vs declared use,"C(ses_amai, Treatment(reference=4))[T.3]",C/C-,0.5384776525770167,0.316639775843426,0.9157351806244161,0.022319033907806384
+Model 3,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.1]",Pacific,4.661168474382308,1.9855299859361157,10.942414217094848,0.0004074011374845939
+Model 3,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.2]",North,1.71525015955527,0.770962943129614,3.81611481598767,0.18602362353034707
+Model 3,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.3]",Bajío,2.0109632036356593,0.9076453476456983,4.455455004386989,0.08521069622888759
+Model 3,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.5]",Mexico City Metropolitan Area,1.4796426847827626,0.6179045373930135,3.5431726782071298,0.3791821014969037
+Model 3,Uncertainty vs declared use,"C(region, Treatment(reference=4))[T.6]",Southeast,1.4352616514856082,0.6490778844238613,3.1736961891001494,0.37213559212394964
+Model 3,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.2]",3-5 hours,0.5228723319438177,0.25809623399448717,1.0592772753057897,0.07184561637592157
+Model 3,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.3]",5-7 hours,0.8051340462848091,0.3976760731707779,1.6300725042830744,0.5470024070010147
+Model 3,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.4]",7-9 hours,0.36406695823122076,0.11529033465908786,1.14966055452668,0.08502521866178843
+Model 3,Uncertainty vs declared use,"C(daily_connection_time, Treatment(reference=1))[T.5]",More than 9 hours,0.4465280882143103,0.2130632030575203,0.9358130859907265,0.03270457755330677
+Model 3,Uncertainty vs declared use,age_z_model,"Age, 1-SD increase",1.5434095375279724,1.1553822319529403,2.0617531883849627,0.0033078908856727326
+Model 3,Uncertainty vs declared use,productive_educational_repertoire_z_model,"Productive-educational repertoire, 1-SD increase",0.5897788908058982,0.39286051191941895,0.8854011270839613,0.010861716547879957
+Model 3,Uncertainty vs declared use,transactional_repertoire_z_model,"Transactional repertoire, 1-SD increase",0.5197939631207288,0.331807839660078,0.8142838468601183,0.004276391382103959
+Model 3,Uncertainty vs declared use,informational_repertoire_z_model,"Informational repertoire, 1-SD increase",1.191555765969663,0.8793299033616748,1.6146444445794925,0.2582726556299153
+Model 3,Uncertainty vs declared use,social_communication_repertoire_z_model,"Social and communication repertoire, 1-SD increase",1.1695858377861883,0.8502238264268761,1.6089069600634978,0.3356703908666291
+Model 3,Uncertainty vs declared use,entertainment_repertoire_z_model,"Entertainment repertoire, 1-SD increase",0.9701424727564817,0.7094842277876559,1.326564256940394,0.849411295257284
